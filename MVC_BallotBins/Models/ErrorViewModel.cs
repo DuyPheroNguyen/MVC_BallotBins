@@ -1,4 +1,4 @@
-namespace MVC_BallotBins.Models
+namespace BallotBinMVC.Models
 {
     public class ErrorViewModel
     {
