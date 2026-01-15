@@ -1,0 +1,15 @@
+﻿@model MVC_BallotBins.Models.TableAfvaldetectie
+
+<h2>Delete</h2>
+
+<p>Weet je zeker dat je dit record wil verwijderen?</p>
+
+<p><b>Id:</b> @Model.Id</p>
+<p><b>Stelling:</b> @Model.Stelling</p>
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Ja, verwijderen</button>
+    <a asp-action="Index">Annuleren</a>
+</form>

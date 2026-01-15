@@ -1,0 +1,21 @@
+﻿@model MVC_BallotBins.Models.TableAfvaldetectie
+
+<h2>Details</h2>
+
+<p><b>Id:</b> @Model.Id</p>
+<p><b>Naam:</b> @Model.Naam</p>
+<p><b>Tijd:</b> @Model.Tijd</p>
+<p><b>Stelling:</b> @Model.Stelling</p>
+<p><b>Antwoord A:</b> @Model.AntwoordA</p>
+<p><b>Antwoord B:</b> @Model.AntwoordB</p>
+<p><b>Voor:</b> @Model.StemmenVoor</p>
+<p><b>Tegen:</b> @Model.StemmenTegen</p>
+<p><b>Afval teller:</b> @Model.AfvalTeller</p>
+<p><b>Capaciteit:</b> @Model.Capaciteit</p>
+<p><b>Status:</b> @Model.PrullenbakStatus</p>
+<p><b>Kaart:</b> @Model.Kaart</p>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id">Edit</a> |
+    <a asp-action="Index">Terug</a>
+</p>

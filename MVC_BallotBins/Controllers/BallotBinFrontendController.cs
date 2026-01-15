@@ -1,4 +1,4 @@
-﻿using BallotBinMVC.Data;
+﻿using MVC_BallotBins.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 

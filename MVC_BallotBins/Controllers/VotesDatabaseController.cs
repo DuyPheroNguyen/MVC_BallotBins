@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
  
-namespace BallotBinMVC.Controllers
+namespace MVC_BallotBins.Controllers
 {
     [ApiController]
     [Route("[controller]")]

@@ -1,45 +1,46 @@
-﻿using System;
+﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace BallotBinMVC.Models
+namespace MVC_BallotBins.Models
 {
-    [Table("table_afvaldetectie")]
+    [Table("table_afvaldetectie", Schema = "dbo")]
     public class TableAfvaldetectie
     {
-        [Column("id")]
-        public string id { get; set; } = string.Empty;
+        [Key]
+        [Column("id", TypeName = "nchar(10)")]
+        public string Id { get; set; } = string.Empty;
 
-        [Column("naam")]
-        public string naam { get; set; } = string.Empty;
+        [Column("naam", TypeName = "varchar(50)")]
+        public string? Naam { get; set; }
 
-        [Column("tijd")]
-        public DateTime tijd { get; set; }
+        [Column("tijd", TypeName = "datetime")]
+        public DateTime Tijd { get; set; }
 
-        [Column("stelling")]
-        public string stelling { get; set; } = string.Empty;
+        [Column("stelling", TypeName = "varchar(50)")]
+        public string Stelling { get; set; } = string.Empty;
 
-        [Column("antwoord_A")]
-        public string antwoord_A { get; set; } = string.Empty;
+        [Column("antwoord_A", TypeName = "varchar(50)")]
+        public string? AntwoordA { get; set; }
 
-        [Column("antwoord_B")]
-        public string antwoord_B { get; set; } = string.Empty;
+        [Column("antwoord_B", TypeName = "varchar(50)")]
+        public string? AntwoordB { get; set; }
 
         [Column("stemmen_voor")]
-        public int stemmen_voor { get; set; }
+        public int StemmenVoor { get; set; }
 
         [Column("stemmen_tegen")]
-        public int stemmen_tegen { get; set; }
+        public int StemmenTegen { get; set; }
 
         [Column("afval_teller")]
-        public int afvalteller { get; set; }
+        public int AfvalTeller { get; set; }
 
         [Column("capaciteit")]
-        public int capaciteit { get; set; }
+        public int Capaciteit { get; set; }
 
-        [Column("prullenbak_status")]
-        public string prullenbak_status { get; set; } = string.Empty;
+        [Column("prullenbak_status", TypeName = "varchar(50)")]
+        public string? PrullenbakStatus { get; set; }
 
-        [Column("kaart")]
-        public string kaart { get; set; } = string.Empty;
+        [Column("kaart", TypeName = "varchar(max)")]
+        public string Kaart { get; set; } = string.Empty;
     }
 }

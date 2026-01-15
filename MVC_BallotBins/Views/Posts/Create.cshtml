@@ -1,0 +1,76 @@
+﻿@model MVC_BallotBins.Models.TableAfvaldetectie
+
+<h2>Nieuwe afvaldetectie</h2>
+
+<form asp-action="Create" method="post">
+    @Html.AntiForgeryToken()
+
+    <div>
+        <label>Id (nchar(10))</label><br />
+        <input asp-for="Id" />
+        <span asp-validation-for="Id" style="color:red"></span>
+    </div>
+
+    <div>
+        <label>Naam</label><br />
+        <input asp-for="Naam" />
+    </div>
+
+    <div>
+        <label>Tijd</label><br />
+        <input asp-for="Tijd" type="datetime-local" />
+    </div>
+
+    <div>
+        <label>Stelling</label><br />
+        <input asp-for="Stelling" />
+    </div>
+
+    <div>
+        <label>Antwoord A</label><br />
+        <input asp-for="AntwoordA" />
+    </div>
+
+    <div>
+        <label>Antwoord B</label><br />
+        <input asp-for="AntwoordB" />
+    </div>
+
+    <div>
+        <label>Stemmen voor</label><br />
+        <input asp-for="StemmenVoor" type="number" />
+    </div>
+
+    <div>
+        <label>Stemmen tegen</label><br />
+        <input asp-for="StemmenTegen" type="number" />
+    </div>
+
+    <div>
+        <label>Afval teller</label><br />
+        <input asp-for="AfvalTeller" type="number" />
+    </div>
+
+    <div>
+        <label>Capaciteit</label><br />
+        <input asp-for="Capaciteit" type="number" />
+    </div>
+
+    <div>
+        <label>Status</label><br />
+        <input asp-for="PrullenbakStatus" />
+    </div>
+
+    <div>
+        <label>Kaart</label><br />
+        <textarea asp-for="Kaart" rows="4" cols="60"></textarea>
+        <span asp-validation-for="Kaart" style="color:red"></span>
+    </div>
+
+    <button type="submit">Opslaan</button>
+    <a asp-action="Index">Annuleren</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

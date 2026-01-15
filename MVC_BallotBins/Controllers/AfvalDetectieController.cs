@@ -2,10 +2,10 @@
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using BallotBinMVC.Data;
-using BallotBinMVC.Models;
+using MVC_BallotBins.Data;
+using MVC_BallotBins.Models;
 
-namespace BallotBinMVC.Controllers
+namespace MVC_BallotBins.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
@@ -21,7 +21,7 @@ namespace BallotBinMVC.Controllers
         [HttpGet]
         public async Task<IActionResult> GetAll()
         {
-            var items = await _context.afvaldetectie.ToListAsync();
+            var items = await _context.Afvaldetecties.ToListAsync();
             return Ok(items);
         }
     }

@@ -1,8 +1,8 @@
-﻿using BallotBinMVC.Data;
+﻿using MVC_BallotBins.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace BallotBinMVC.Controllers
+namespace MVC_BallotBins.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

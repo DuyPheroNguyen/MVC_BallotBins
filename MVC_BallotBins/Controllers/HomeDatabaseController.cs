@@ -1,9 +1,8 @@
-﻿using BallotBinMVC.Models;
+﻿using MVC_BallotBins.Models;
 using Microsoft.AspNetCore.Mvc;
-using MVC_BallotBins.Models;
 using System.Diagnostics;
 
-namespace BallotBinMVC.Controllers
+namespace MVC_BallotBins.Controllers
 {
     public class HomeDatabaseController : Controller
     {

@@ -1,0 +1,40 @@
+﻿@model IEnumerable<MVC_BallotBins.Models.TableAfvaldetectie>
+
+<h2>Afvaldetectie (CRUD)</h2>
+
+<p>
+    <a asp-action="Create">Nieuwe toevoegen</a> |
+    <a asp-controller="Admin" asp-action="Index">Terug naar Admin</a>
+</p>
+
+<table border="1" cellpadding="6">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Naam</th>
+            <th>Tijd</th>
+            <th>Stelling</th>
+            <th>Voor</th>
+            <th>Tegen</th>
+            <th>Acties</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Naam</td>
+                <td>@item.Tijd</td>
+                <td>@item.Stelling</td>
+                <td>@item.StemmenVoor</td>
+                <td>@item.StemmenTegen</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

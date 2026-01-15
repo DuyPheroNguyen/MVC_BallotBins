@@ -1,0 +1,73 @@
+﻿@model MVC_BallotBins.Models.TableAfvaldetectie
+
+<h2>Edit</h2>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="Id" />
+
+    <p><b>Id:</b> @Model.Id</p>
+
+    <div>
+        <label>Naam</label><br />
+        <input asp-for="Naam" />
+    </div>
+
+    <div>
+        <label>Tijd</label><br />
+        <input asp-for="Tijd" type="datetime-local" />
+    </div>
+
+    <div>
+        <label>Stelling</label><br />
+        <input asp-for="Stelling" />
+    </div>
+
+    <div>
+        <label>Antwoord A</label><br />
+        <input asp-for="AntwoordA" />
+    </div>
+
+    <div>
+        <label>Antwoord B</label><br />
+        <input asp-for="AntwoordB" />
+    </div>
+
+    <div>
+        <label>Stemmen voor</label><br />
+        <input asp-for="StemmenVoor" type="number" />
+    </div>
+
+    <div>
+        <label>Stemmen tegen</label><br />
+        <input asp-for="StemmenTegen" type="number" />
+    </div>
+
+    <div>
+        <label>Afval teller</label><br />
+        <input asp-for="AfvalTeller" type="number" />
+    </div>
+
+    <div>
+        <label>Capaciteit</label><br />
+        <input asp-for="Capaciteit" type="number" />
+    </div>
+
+    <div>
+        <label>Status</label><br />
+        <input asp-for="PrullenbakStatus" />
+    </div>
+
+    <div>
+        <label>Kaart</label><br />
+        <textarea asp-for="Kaart" rows="4" cols="60"></textarea>
+    </div>
+
+    <button type="submit">Opslaan</button>
+    <a asp-action="Index">Terug</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
